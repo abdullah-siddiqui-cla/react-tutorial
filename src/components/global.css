@@ -1,0 +1,6 @@
+/* A simple global style */
+.globalBox {
+  border: 2px solid #444;
+  padding: 10px;
+  margin-top: 20px;
+}
