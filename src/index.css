@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@theme {
+  /* Custom breakpoints for responsive design */
+  --breakpoint-3xl: 1920px;
+  --breakpoint-4xl: 2560px;
+
+  /* Custom max-width values */
+  --max-width-3xl: 1920px;
+  --max-width-4xl: 2560px;
+}
