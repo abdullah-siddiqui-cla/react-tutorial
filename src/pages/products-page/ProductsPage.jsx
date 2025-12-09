@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Outlet } from "react-router-dom";
 import ProductTile from "./ProductTile";
+import httpClient from "../../utils/httpClient";
 
 export default function ProductsPage() {
   // /products -> ProductsPage
@@ -9,11 +10,9 @@ export default function ProductsPage() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    fetch("https://dummyjson.com/products")
-      .then((res) => res.json())
-      .then((data) => {
-        setProducts(data.products);
-      });
+    httpClient.get("/products").then(({ data }) => {
+      setProducts(data.products);
+    });
   }, []);
 
   return (
